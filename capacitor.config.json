@@ -1,0 +1,21 @@
+{
+  "appId": "com.chaiapps.snake",
+  "appName": "סנייק",
+  "webDir": "www",
+  "server": {
+    "url": "https://emona501-prog.github.io/snake-merchok/",
+    "cleartext": false,
+    "errorPath": "index.html"
+  },
+  "android": {
+    "backgroundColor": "#040d14"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 600,
+      "backgroundColor": "#040d14",
+      "showSpinner": false,
+      "androidScaleType": "CENTER_CROP"
+    }
+  }
+}
